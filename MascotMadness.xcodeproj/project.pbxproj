@@ -6,8 +6,13 @@
 	objectVersion = 90;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3C164A5E30270E24009633EB /* Media.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3C164A5D30270E24009633EB /* Media.xcassets */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* MascotMadness.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MascotMadness.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C164A5D30270E24009633EB /* Media.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Media.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -30,6 +35,7 @@
 		000000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
+				3C164A5D30270E24009633EB /* Media.xcassets */,
 				000000000000000000000010 /* MascotMadness */,
 				000000000000000000000020 /* Products */,
 			);
@@ -102,6 +108,7 @@
 		000000000000000140000000 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				3C164A5E30270E24009633EB /* Media.xcassets in Resources */,
 			);
 		};
 /* End PBXResourcesBuildPhase section */

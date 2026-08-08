@@ -4,17 +4,13 @@ var rightArm: some BodyPart {
     RightArm {
         RightUpperArmSegment {
             ZStack {
-                Rectangle()
-                    .frame(width: 30, height: 200)
-                    .foregroundStyle(.orange)
+             
             }
         }
     } foreArm: {
         RightLowerArmSegment {
             ZStack {
-                Rectangle()
-                    .frame(width: 30, height: 200)
-                    .foregroundStyle(.red)
+                Image("rightarm")
             }
         }
     }
